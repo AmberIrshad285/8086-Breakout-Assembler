@@ -190,7 +190,7 @@ color_index = 0 (initial)
 On successful brick break:
 color_index = (color_index + 1) % 4
 paddle_color = color_cycle[color_index]
-#Screenshots
+# Screenshots
 <img width="470" height="267" alt="B1" src="https://github.com/user-attachments/assets/d54a7cb2-6543-4953-a78b-2026761f671d" />
 <img width="468" height="264" alt="B2" src="https://github.com/user-attachments/assets/821e405f-674d-4a12-968a-590912e7b240" />
 <img width="471" height="261" alt="B3" src="https://github.com/user-attachments/assets/4b852198-5793-43e5-be34-b7273996c966" />
