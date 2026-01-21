@@ -190,4 +190,22 @@ color_index = 0 (initial)
 On successful brick break:
 color_index = (color_index + 1) % 4
 paddle_color = color_cycle[color_index]
+#Screenshots
+<img width="470" height="267" alt="B1" src="https://github.com/user-attachments/assets/d54a7cb2-6543-4953-a78b-2026761f671d" />
+<img width="468" height="264" alt="B2" src="https://github.com/user-attachments/assets/821e405f-674d-4a12-968a-590912e7b240" />
+<img width="471" height="261" alt="B3" src="https://github.com/user-attachments/assets/4b852198-5793-43e5-be34-b7273996c966" />
+<img width="474" height="258" alt="B4" src="https://github.com/user-attachments/assets/3f4b34d6-a4e1-4167-963c-12b7a4a6a4f7" />
+<img width="470" height="258" alt="B5" src="https://github.com/user-attachments/assets/788a745e-0a35-4e26-9f6a-6e99cd2dd1be" />
+<img width="465" height="264" alt="B6" src="https://github.com/user-attachments/assets/734750ed-5d73-419c-8880-165ec8cd947e" />
+<img width="471" height="268" alt="B7" src="https://github.com/user-attachments/assets/8cf9b684-0a68-463e-8545-9a997e7abf8d" />
+<img width="469" height="262" alt="B8" src="https://github.com/user-attachments/assets/1125916e-eca9-44ba-a452-b6322f64e6e2" />
+<img width="472" height="261" alt="B9" src="https://github.com/user-attachments/assets/5ccc4f0d-fa19-4ae8-9d55-2a4277419ffe" />
+<img width="469" height="262" alt="B10" src="https://github.com/user-attachments/assets/ced93368-1cc6-4b21-9c37-feaa891c6a35" />
+<img width="471" height="265" alt="B11" src="https://github.com/user-attachments/assets/4715f16b-8e3c-4962-8f6b-5e74e3be4739" />
+<img width="468" height="261" alt="B12" src="https://github.com/user-attachments/assets/4765c6f7-894f-4534-a14c-10c98b3d9ced" />
+<img width="469" height="246" alt="B13" src="https://github.com/user-attachments/assets/4508ca13-6b95-4c02-ad52-b15c30e18623" />
+
+
+
+
 
